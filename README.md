@@ -17,22 +17,6 @@ Install the extension with Composer:
 composer require elementareteilchen/logmodifier
 ```
 
-For local development inside a TYPO3 project, add the repository as a Composer path repository and require the package:
-
-```json
-{
-  "repositories": {
-    "packagesDev": {
-      "type": "path",
-      "url": "./packagesDev/*"
-    }
-  },
-  "require": {
-    "elementareteilchen/logmodifier": "^1.0"
-  }
-}
-```
-
 ## What Gets Registered
 
 The extension registers two TYPO3 log processors for `LogLevel::DEBUG` in `ext_localconf.php`:
