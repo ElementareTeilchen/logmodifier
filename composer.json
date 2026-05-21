@@ -1,0 +1,46 @@
+{
+  "name": "elementareteilchen/logmodifier",
+  "description": "TYPO3 log processors for request URLs and compact exception output.",
+  "type": "typo3-cms-extension",
+  "license": [
+    "GPL-2.0-or-later"
+  ],
+  "keywords": [
+    "TYPO3 CMS",
+    "logging",
+    "log processors",
+    "exceptions"
+  ],
+  "homepage": "https://github.com/ElementareTeilchen/logmodifier",
+  "support": {
+    "issues": "https://github.com/ElementareTeilchen/logmodifier/issues"
+  },
+  "require": {
+    "php": "^8.2",
+    "typo3/cms-core": "^12.4 || ^13.4 || ^14.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "ElementareTeilchen\\Logmodifier\\": "Classes"
+    }
+  },
+  "extra": {
+    "typo3/cms": {
+      "extension-key": "logmodifier"
+    }
+  },
+  "authors": [
+    {
+      "name": "Elementare Teilchen GmbH",
+      "homepage": "https://www.elementare-teilchen.de/",
+      "role": "Developer"
+    }
+  ],
+  "config": {
+    "sort-packages": true,
+    "allow-plugins": {
+      "typo3/class-alias-loader": true,
+      "typo3/cms-composer-installers": true
+    }
+  }
+}
